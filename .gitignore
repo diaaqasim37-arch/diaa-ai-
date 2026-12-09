@@ -1,7 +1,0 @@
-__pycache__/
-.venv/
-node_modules/
-data/settings.json
-dist/
-build/
-*.log
